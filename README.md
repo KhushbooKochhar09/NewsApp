@@ -1,7 +1,7 @@
 # 📰 News Reader App
 
-A simple React Native app to read the latest news headlines.  
-It uses the **NewsAPI/GNews API**, supports pagination, pull-to-refresh, and caches articles using **MMKV** for offline access.
+App to read the latest news headlines.  
+It uses the **News API**, supports pagination, pull-to-refresh, and caches articles using **MMKV** for offline access.
 
 ---
 
@@ -18,7 +18,7 @@ It uses the **NewsAPI/GNews API**, supports pagination, pull-to-refresh, and cac
 
 ## 📸 Screenshots  
 
-![App Screenshot](./Screenshot%202025-09-26%20at%204.23.30%20PM.png)
+![alt text](<Screenshot 2025-09-26 at 4.23.30 PM.png>)
 
 ---
 
@@ -27,7 +27,7 @@ It uses the **NewsAPI/GNews API**, supports pagination, pull-to-refresh, and cac
 ```
 src/
  ├─ api/
- │   └─ newsApi.ts        # API integration (GNews)
+ │   └─ newsApi.ts        # API integration 
  ├─ components/
  │   ├─ NewsItem.tsx      # Single article card
  │   └─ NewsList.tsx      # FlatList with pagination + refresh
@@ -46,8 +46,8 @@ In **`src/api/newsApi.ts`**, replace:
 const API_KEY = "YOUR_API_KEY";
 ```
 
-with your own GNews/NewsAPI key.  
-👉 Get one from [GNews](https://gnews.io/) or [NewsAPI](https://newsapi.org/).
+with your own NewsAPI key.  
+👉 Get one from [NewsAPI](https://newsapi.org/).
 
 ---
 
@@ -65,17 +65,7 @@ with your own GNews/NewsAPI key.
 ## 🚀 Future Improvements
 
 - Add **details screen** when tapping on an article  
-- **Dark mode** support  
-- Infinite scroll with **skeleton loaders**  
-
----
-
-## 🛠️ Tech Stack
-
-- **React Native**  
-- **GNews / NewsAPI**  
-- **MMKV (for offline caching)**  
-- **React Navigation**  
+- **Dark mode** support    
 
 ---
 
