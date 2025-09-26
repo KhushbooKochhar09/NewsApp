@@ -1,26 +1,30 @@
-📰 News Reader App
+# 📰 News Reader App
 
-App to read the latest news headlines.
-It uses the NewsAPI API, supports pagination, pull-to-refresh, and caches articles using MMKV for offline access.
+A simple React Native app to read the latest news headlines.  
+It uses the **NewsAPI/GNews API**, supports pagination, pull-to-refresh, and caches articles using **MMKV** for offline access.
 
-✨ Features
+---
 
-Top Headlines with images, titles, and descriptions
+## ✨ Features
 
-Pagination → loads more news as you scroll
+- **Top Headlines** with images, titles, and descriptions  
+- **Pagination** → loads more news as you scroll  
+- **Pull-to-refresh** → swipe down to get fresh news  
+- **Offline Caching with MMKV**  
+- **Error Handling** → shows retry option if the API fails  
+- **Loading Indicators**  
 
-Pull-to-refresh → swipe down to get fresh news
+---
 
-Offline Caching with MMKV
+## 📸 Screenshots  
 
-Error Handling → shows retry option if the API fails
+![App Screenshot](./Screenshot%202025-09-26%20at%204.23.30%20PM.png)
 
-Loading Indicators
+---
 
-📸 Screenshots
-![alt text](<Screenshot 2025-09-26 at 4.23.30 PM.png>)
-	
-📂 Project Structure
+## 📂 Project Structure
+
+```
 src/
  ├─ api/
  │   └─ newsApi.ts        # API integration (GNews)
@@ -30,32 +34,51 @@ src/
  ├─ storage/
  │   └─ storage.ts        # MMKV caching
  └─ App.tsx               # Root component
+```
 
+---
 
-In src/api/newsApi.ts, replace:
+## 🔑 Setup
 
-const API_KEY with your own key.
+In **`src/api/newsApi.ts`**, replace:
 
+```ts
+const API_KEY = "YOUR_API_KEY";
+```
 
+with your own GNews/NewsAPI key.  
+👉 Get one from [GNews](https://gnews.io/) or [NewsAPI](https://newsapi.org/).
 
-📖 How It Works
+---
 
-On launch → loads cached articles (if available)
+## 📖 How It Works
 
-If cache is fresh (<10 mins), shows it without API call
+- On launch → loads cached articles (if available)  
+- If cache is fresh (<10 mins), shows it without API call  
+- Otherwise → fetches fresh news from GNews API  
+- Scroll down → loads next page of news  
+- Pull down → refreshes from page 1  
+- No internet / API error → shows cached data or retry button  
 
-Otherwise → fetches fresh news from GNews API
+---
 
-Scroll down → loads next page of news
+## 🚀 Future Improvements
 
-Pull down → refreshes from page 1
+- Add **details screen** when tapping on an article  
+- **Dark mode** support  
+- Infinite scroll with **skeleton loaders**  
 
-No internet / API error → shows cached data or retry button
+---
 
-🚀 Future Improvements
+## 🛠️ Tech Stack
 
-Add details screen when tapping on an article
+- **React Native**  
+- **GNews / NewsAPI**  
+- **MMKV (for offline caching)**  
+- **React Navigation**  
 
-Dark mode support
+---
 
-Infinite scroll with skeleton loaders
+## 📄 License
+
+This project is licensed under the **MIT License**.
